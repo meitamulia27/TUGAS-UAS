@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color:pink
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    background-color: beige;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: pink;
+}
+
+.soal {
+    margin-bottom: 15px;
+    background-color:bisque ;
+}
+
+label {
+    display: block;
+    margin: 5px 0;
+}
+
+button {
+    padding: 8px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: yellow
+}
+
+#hasil {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}

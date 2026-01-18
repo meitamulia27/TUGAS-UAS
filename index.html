@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kuis Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>KUIS ONLINE</h2>
+    <h2> jawablah dengan benar!</h2>
+
+    <form id="quizForm">
+
+        <div class="soal">
+            <p>1. HTML merupakan singkatan dari?</p>
+            <label><input type="radio" name="q1" value="20"> Hyper Text Markup Language</label>
+            <label><input type="radio" name="q1" value="0"> Hyper Tool Markup Language</label>
+            <label><input type="radio" name="q1" value="0"> High Text Markup Language</label>
+            <label><input type="radio" name="q1" value="0"> Hyper Text Machine Language</label>
+        </div>
+
+        <div class="soal">
+            <p>2. Fungsi utama CSS adalah?</p>
+            <label><input type="radio" name="q2" value="20"> Mengatur tampilan website</label>
+            <label><input type="radio" name="q2" value="0"> Mengolah data</label>
+            <label><input type="radio" name="q2" value="0"> Menghubungkan database</label>
+            <label><input type="radio" name="q2" value="0"> Menjalankan server</label>
+        </div>
+
+        <div class="soal">
+            <p>3. JavaScript biasanya dijalankan di?</p>
+            <label><input type="radio" name="q3" value="20"> Browser</label>
+            <label><input type="radio" name="q3" value="0"> Database</label>
+            <label><input type="radio" name="q3" value="0"> Compiler</label>
+            <label><input type="radio" name="q3" value="0"> Sistem Operasi</label>
+        </div>
+
+        <div class="soal">
+            <p>4. Tag HTML untuk membuat paragraf adalah?</p>
+            <label><input type="radio" name="q4" value="20"> p</label>
+            <label><input type="radio" name="q4" value="0"> div</label>
+            <label><input type="radio" name="q4" value="0"> span</label>
+            <label><input type="radio" name="q4" value="0"> br</label>
+        </div>
+
+        <div class="soal">
+            <p>5. Berikut ini yang bukan merupakan contoh web browser adalah?</p>
+            <label><input type="radio" name="q5" value="20"> Google drive</label>
+            <label><input type="radio" name="q5" value="0"> Google Chrome</label>
+            <label><input type="radio" name="q5" value="0"> Netscape</label>
+            <label><input type="radio" name="q5" value="0"> safari</label>
+        </div>
+
+        <button type="button" onclick="cekKuis()">Kirim</button>
+        <button type="button" onclick="resetKuis()">Ulangi Kuis</button>
+
+    </form>
+
+    <div id="hasil"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
